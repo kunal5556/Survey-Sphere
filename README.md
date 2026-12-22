@@ -1,8 +1,29 @@
-# Online Survey System
+# Survey Sphere - Online Survey System
 
 A web application where registered users create surveys, publish them with a shareable link,
 collect answers from anyone who opens that link, and view the results as counts, percentages
 and charts. Built with Node.js, Express, EJS and MySQL following the MVC pattern.
+
+---
+
+## Table of Contents
+
+1. [Description](#description)
+2. [Features](#features)
+3. [Technologies Used](#technologies-used)
+4. [npm Packages and Why They Are Needed](#npm-packages-and-why-they-are-needed)
+5. [Folder Structure](#folder-structure)
+6. [Database Schema](#database-schema)
+7. [Installation Steps](#installation-steps)
+8. [Database Setup Steps](#database-setup-steps)
+9. [Migration and Seed Commands](#migration-and-seed-commands)
+10. [Environment Variables](#environment-variables)
+11. [How to Run](#how-to-run)
+12. [Project Workflow](#project-workflow)
+13. [Scripts](#scripts)
+14. [Production Notes](#production-notes)
+15. [Deployment](#deployment)
+16. [Assumptions Made](#assumptions-made)
 
 ---
 
@@ -94,7 +115,7 @@ An admin account can oversee the whole system: every user, every survey, and the
 ## Folder Structure
 
 ```
-complete with SQL/
+Survey-Sphere/
 ├── app.js                  Application entry point
 ├── package.json            Scripts and dependencies
 ├── .env                    Local configuration (not committed)
@@ -217,7 +238,13 @@ responses and answers in one database operation.
 ## Installation Steps
 
 1. Install Node.js (LTS) and MySQL Server.
-2. Open a terminal in the `complete with SQL` folder.
+2. Clone the repository and open its folder:
+
+   ```
+   git clone https://github.com/kunal5556/Survey-Sphere.git
+   cd Survey-Sphere
+   ```
+
 3. Install the packages:
 
    ```
