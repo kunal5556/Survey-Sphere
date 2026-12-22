@@ -4,6 +4,8 @@ A web application where registered users create surveys, publish them with a sha
 collect answers from anyone who opens that link, and view the results as counts, percentages
 and charts. Built with Node.js, Express, EJS and MySQL following the MVC pattern.
 
+**Live demo:** <https://survey-sphere.onrender.com> (free hosting, so the first visit after a quiet period can take about a minute)
+
 ---
 
 ## Table of Contents
